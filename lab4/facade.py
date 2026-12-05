@@ -2,7 +2,7 @@ from .chain import Armor, Shield
 
 
 class GameFacade:
-    """Управляет боем и прячет его детали от остальной игры."""
+
 
     def __init__(self, events):
         self.events = events

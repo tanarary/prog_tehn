@@ -7,7 +7,7 @@ from .proxy import HeroProxy
 
 
 class Game:
-    """Связывает обязательные паттерны в одну игру."""
+
 
     def __init__(self):
         self.heroes = HeroProxy("save.json")

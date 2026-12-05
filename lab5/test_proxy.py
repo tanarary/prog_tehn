@@ -7,7 +7,7 @@ from lab4.proxy import HeroProxy
 
 
 class TestHeroProxy(unittest.TestCase):
-    """Структурный паттерн: Заместитель из лабораторной 4."""
+    """Структурный паттерн"""
 
     def test_uses_cache_and_loads_from_dependency_only_once(self):
         proxy = HeroProxy("unused.json")
